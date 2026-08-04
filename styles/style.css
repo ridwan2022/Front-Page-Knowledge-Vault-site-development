@@ -30,7 +30,8 @@ ul{
 
 /*  Buttons */
 .btn,
-.nav-btn{
+.nav-btn,
+.access-btn{
 
     display:inline-flex;
     align-items:center;
@@ -42,7 +43,9 @@ ul{
 }
 
 .primary-btn,
-.nav-btn{
+.nav-btn,
+.access-btn
+{
 
     background:#30B868;
     color:#fff;
@@ -55,7 +58,8 @@ ul{
 }
 
 .btn:hover,
-.nav-btn:hover{
+.nav-btn:hover,
+.access-btn:hover{
 
     transform:translateY(-4px);
     opacity:.9;
@@ -217,3 +221,115 @@ header{
     height: 35px;
     object-fit: contain;
 }
+
+/*second brain section*/
+.second-brain{
+    padding-top:40px;
+}
+
+.second-brain-container{
+    
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    padding: 0 150px;
+
+}
+
+.brain-image{
+
+    min-height:450px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+
+.brain-content{
+    flex:1;
+}
+
+.section-tag{
+
+    display:inline-block;
+    color:#30B868;
+    font-weight:600;
+    margin-bottom: 16px;
+
+}
+
+.brain-content h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.brain-content p{
+
+    margin-bottom:25px;
+    color:#666;
+
+}
+
+.brain-content ul{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.brain-content li{
+
+    position:relative;
+    padding-left:28px;
+
+}
+
+.brain-content li::before{
+
+    content:"✓";
+    color:#2B59FF;
+    font-weight:bold;
+    position:absolute;
+    left:0;
+
+}
+
+.early-access{
+    margin: 120px 150px;
+    padding: 80px 0;
+    text-align:center;
+    background:#f8f9fc;
+
+}
+
+.early-access h2{
+
+    font-size:42px;
+    margin-bottom:20px;
+    color:#222;
+
+}
+
+.subtitle{
+    max-width:700px;
+    margin:0 auto 25px;
+    color:#666;
+    font-size:18px;
+}
+
+
+.access-btn{
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.access-btn span{
+    font-size:20px;
+}
+
+.small-text{
+    color:#777;
+    margin-top:10px;
+}
+
